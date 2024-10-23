@@ -34,6 +34,8 @@ def classify(data):
         print("This may take a while...")
         from .gather_data import write_data
 
+import utils.transport
+import utils.session
         write_data()
         print("Training data obtained.")
         dataset = load_files("training_data")

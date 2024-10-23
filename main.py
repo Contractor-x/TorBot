@@ -14,6 +14,8 @@ from torbot.modules.info import execute_all
 from torbot.modules.linktree import LinkTree
 
 
+import utils.transport
+import utils.session
 def print_tor_ip_address(client: httpx.Client) -> None:
     """
     https://check.torproject.org/ tells you if you are using tor and it

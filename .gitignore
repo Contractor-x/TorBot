@@ -25,7 +25,6 @@ __pycache__/
 .*.swp
 .ropeproject/
 .idea/
-.vscode/
 .DS_Store
 
 venv/
@@ -36,3 +35,5 @@ torbot/modules/nlp/training_data/
 
 # Deployment artifacts
 dist
+config.bat
+node_modules
